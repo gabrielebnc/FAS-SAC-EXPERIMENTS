@@ -1,0 +1,4 @@
+# FAS SAC Experiment logs
+Logs of every SAC iteration we tested, in chronological order, from the first CC1 run (22 November 2026) to the CC3 release (16 December 2026). The last rows of the timeline (17–18 December) are the final report's supporting studies; they use V3 as released and train nothing new. An iteration counts as significant when it changed the state, reward, actions, decision timing, training method or deployed configuration of the policy. Each log answers three questions: what changed against its parent, why, and what the results were.
+
+The listed experiments are only those related to the evolution of the SAC Strategy, secondary support experiments may be mentioned.
